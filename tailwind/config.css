@@ -39,5 +39,12 @@ html.dark {
   display: unset;
 }
 
+.dots {
+  content: "";
+  flex: 1; /* takes up all remaining space */
+  border-bottom: 2px dotted #000;
+  margin: 0 2px;
+}
+
 /* Tailwind thing */
 /* $ npx @tailwindcss/cli -i ./tailwind/config.css -o ./Public/CSS/app.css --watch */

@@ -1,22 +1,24 @@
 ---
-import Social from "./Social.astro";
+// import Social from "./Social.astro";
 
 const pageTitle = "The Enjoy Inn Chinese Restaurant";
-const buttonStyle =
-  "hover:brightness-70 rounded-full px-4 py-2 text-sm font-semibold cursor-pointer select-none";
+const phoneNumber = "(08) 9250 8618";
 
 // Column Titles
-const columnTitles = "text-base font-italic opacity-80";
+const columnTitles = "uppercase font-mono opacity-70";
 
 // Column 2 Buttons
-const pageButtons = "text-2xl font-italic mt-auto";
+const pageButtons = "text-xl font-italic mt-auto ";
 ---
 
+<!-- Import JS function -->
+<script src="../../app.js"></script>
+
 <!-- Footer  -->
-<footer class="flex bottom-0 left-0 w-full justify-center py-3 bg-primary text-white">
-  <section class="flex flex-col sm:flex-row my-10 w-full px-7 max-w-7xl">
+<footer class="flex bottom-0 left-0 w-full justify-center p-5 bg-primary text-white text-center md:text-left">
+  <section class="flex flex-col my-5 md:flex-row gap-10 md:gap-0 w-full">
     <!-- Column 1 -->
-    <div class="flex flex-col flex-1 bg-green-700">
+    <div class="flex flex-col flex-1">
       <a
         href="/"
         class="flex flex-col cursor-pointer select-none items-center gap-3"
@@ -24,74 +26,71 @@ const pageButtons = "text-2xl font-italic mt-auto";
         <img
           src="../../public/images/logo_pot_fill.svg"
           alt="Enjoy Inn logo image"
-          class="w-2/3"
+          class="w-1/2"
         />
-        <p class="font-bold text-2xl">{pageTitle}</p>
+        <p class="font-bold text-2xl text-center">{pageTitle}</p>
       </a>
     </div>
 
     <!-- Column 2 -->
-    <div class="flex flex-col flex-1 bg-green-800">
-      <!-- PAGE -->
-      <div class="flex flex-col gap-5 mx-auto bg-orange-700">
-        <h3 class={columnTitles}>PAGE</h3>
-        <a class={pageButtons} href="/">
-          Home
-        </a>
-        <a class={pageButtons} href="/menu">
-          Menu
-        </a>
-        <a class={pageButtons} href="/menu">
-          MenuMenuMenu
-        </a>
-        <a class={pageButtons} href="/menu">
-          MenuMenuMenuMenu
-        </a>
-        <a class={pageButtons} href="/menu">
-          MenuMenu
-        </a>
-
-        <!-- SOCIALS -->
-        <div class="flex flex-col gap-5">
-          <h3 class={columnTitles}>SOCIALS</h3>
-          <a
-            class="flex flex-row"
-            href="https://www.facebook.com/EnjoyInnChineseRestaurant"
-          >
-            <!-- <img
-                class="w-1/10"
-                src="../../public/images/icon_facebook.svg"
-                alt="facebook logo"
-              /> -->
-            <p class="flex my-auto">facebook</p>
+    <div class="flex flex-col flex-1">
+      <div class="flex flex-col gap-5">
+        <!-- PAGE -->
+        <div class="flex flex-col gap-5 mx-auto w-3/4">
+          <h3 class={columnTitles}>Page</h3>
+          <a class={pageButtons} href="/">
+            Home
           </a>
-          <!-- <Social platform="facebook" username="EnjoyInnChineseRestaurant" /> -->
+          <a class={pageButtons} href="/menu">
+            Menu
+          </a>
+          <a class={pageButtons} href="/menu">
+            MenuMenuMenu
+          </a>
+          <a class={pageButtons} href="/menu">
+            MenuMenu
+          </a>
         </div>
       </div>
     </div>
 
     <!-- Column 3 -->
-    <div class="flex flex-col flex-1 bg-green-700">
-      <div class="flex flex-col gap-5 mx-auto">
-        <h3 class={columnTitles}>CONTACT</h3>
-        <div class="flex flex-row w-100 my-auto">
+    <div class="flex flex-col flex-1">
+      <div class="flex flex-col gap-5 mx-auto w-3/4">
+        <h3 class={columnTitles}>Contact</h3>
+        <div id="call-btn" class="flex flex-row my-auto">
           <img
             src="../../public/images/icon_phone.svg"
             alt="icon of phone"
-            class="w-1/15 mr-5"
+            class="size-6 mr-5 mt-1"
           />
-
-          <a class={pageButtons} href="tel:9250 8618">
-            (08) 9250 8618
-          </a>
+          <a class={pageButtons}>{phoneNumber}</a>
         </div>
-        <div class="flex flex-row w-100 my-auto">
+        <div id="map" class="flex flex-row my-auto">
           <img
             src="../../public/images/icon_location.svg"
-            alt="icon of phone"
-            class="w-1/15 mr-5"
+            alt="icon of location mark"
+            class="size-6 mr-5 mt-1"
           />
-          <p class={pageButtons}>LOCATION</p>
+          <p class={pageButtons}>7 O'Connor Rd, Stratton WA 6056</p>
+        </div>
+      </div>
+
+      <!-- SOCIALS -->
+      <div class="flex flex-col mt-5 gap-5 mx-auto w-3/4">
+        <h3 class={columnTitles}>Socials</h3>
+        <div class="flex flex-row">
+          <a
+            class="flex flex-row md:mx-0 mx-auto"
+            href="https://www.facebook.com/EnjoyInnChineseRestaurant"
+          >
+            <img
+              src="../../public/images/icon_facebook.svg"
+              alt="icon of facebook"
+              class="size-6 mr-5 mt-1"
+            />
+            <p class={pageButtons}>facebook</p>
+          </a>
         </div>
       </div>
     </div>
