@@ -1,4 +1,7 @@
 ---
+title: "Enjoy Inn"
+description: "Information center for quick changes requiring no coding experience"
+
 # Title
 nameOne: "Enjoy Inn"
 nameTwo: "Chinese Restaurant"

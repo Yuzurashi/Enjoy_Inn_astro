@@ -6,7 +6,6 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import Sticky from "../components/stickyCallBtn.astro";
 
-import "../../tailwind/config.css";
 import "../../public/css/app.css";
 ---
 
@@ -28,6 +27,7 @@ import "../../public/css/app.css";
     <meta name="generator" content={Astro.generator} />
     <title>{info.pageTitle}</title>
     <link rel="icon" type="image/svg+xml" href="/images/logo_pot_fill.svg" />
+    <link rel="stylesheet" href="/css/app.css" />
   </head>
   <body class="bg-surface">
     <Header />

@@ -53,7 +53,7 @@
 @font-face {
   /* Cursive */
   font-family: "GreatVibes";
-  src: url("/public/fonts/GreatVibes-Regular.ttf") format("truetype");
+  src: url("/fonts/GreatVibes-Regular.ttf") format("truetype");
   font-weight: 200;
   font-style: normal;
   font-display: swap;
@@ -61,22 +61,21 @@
 @font-face {
   /* Block */
   font-family: "Cormorant";
-  src: url("/public/fonts/CormorantGaramond-Medium.ttf") format("truetype");
+  src: url("/fonts/CormorantGaramond-Medium.ttf") format("truetype");
   font-weight: 200;
   font-display: swap;
 }
 @font-face {
   /* Characters */
   font-family: "MaShanZheng";
-  src: url("/public/fonts/MaShanZheng-Regular.ttf") format("truetype");
+  src: url("/fonts/MaShanZheng-Regular.ttf") format("truetype");
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   /* Body txt */
   font-family: "Open Sans";
-  src: url("/public/fonts/OpenSans-VariableFont_wdth,wght.ttf")
-    format("truetype");
+  src: url("/fonts/OpenSans-VariableFont_wdth,wght.ttf") format("truetype");
   font-style: normal;
   font-display: swap;
 }
