@@ -34,7 +34,9 @@ function navigationResponsive() {
   const navigation = document.getElementById("navigation");
   const menu = document.getElementById("menu");
 
-  menu.addEventListener("click", function () {
+  menu.addEventListener("click", function (event) {
+    event.stopPropagation();
+
     if (navigation.classList.contains("hidden")) {
       navigation.classList.add("flex", "flex-col");
       navigation.classList.remove("hidden");
@@ -43,7 +45,16 @@ function navigationResponsive() {
       navigation.classList.remove("flex", "flex-col");
     }
   });
+
+  document.addEventListener("click", function (event) {
+    // If click is outside both navigation and hamburger icon
+    if (!navigation.contains(event.target) && !menu.contains(event.target)) {
+      navigation.classList.add("hidden");
+      navigation.classList.remove("flex", "flex-col");
+    }
+  });
 }
+
 navigationResponsive();
 
 // Sticky call button
