@@ -3,23 +3,45 @@ import Menu from "./Menu.astro";
 import Navigation from "./Navigation.astro";
 import ThemeIcon from "../components/ThemeIcon.astro";
 
-const pageTitle = "The Enjoy Inn Chinese Restaurant";
+const pageTitle =
+  "flex my-auto md:mx-0 items-center justify-center text-nowrap font-bold tracking-wide";
+
+// import markdown information;
+import info from "../js/import";
 ---
 
-<header class="flex justify-center py-3 shadow-lg bg-primary text-white">
-  <section class="flex flex-col sm:flex-row items-center justify-between align-center w-full px-7 max-w-5xl gap-3">
-    <a href="/" class="cursor-pointer select-none flex items-center gap-3">
-      <img
-        src="../../public/images/logo_pot_fill.svg"
-        alt="Enjoy Inn logo image"
-        class="w-1/15 fill-green-500"
-      />
-      <p class="font-bold text-2xl">{pageTitle}</p>
-    </a>
-    <div class="flex justify-between">
+<!-- Sticky Navigation -->
+<header class="sticky top-0 z-50 w-full">
+  <div class="absolute w-full bg-foreground/70 backdrop-blur-md flex md:flex-row flex-col text-center shadow-xl text-surface">
+    <nav class="flex flex-col sm:flex-row items-center w-full px-7 gap-3 py-3">
+      <!-- Icon / Heading -->
+      <a
+        href="/"
+        class="flex flex-row md:justify-start justify-center cursor-pointer w-full select-none gap-4"
+      >
+        <!-- <img
+          src="/images/logo_pot_fill.svg"
+          alt="Enjoy Inn logo image"
+          class="md:w-1/15 w-1/10 flex"
+        /> -->
+        <!-- Text Title -->
+        <p class:list={[pageTitle, "md:text-4xl text-3xl font-logo"]}>
+          {info.nameOne}
+        </p>
+        <p
+          class:list={[pageTitle, "md:text-2xl text-lg font-heading uppercase"]}
+        >
+          {info.nameTwo}
+        </p>
+      </a>
+
+      <!-- Links -->
+      <Navigation />
+      <!-- Hamburger -->
       <Menu />
-    </div>
-    <Navigation />
-    <ThemeIcon /> <!-- Dark/Light mode -->
-  </section>
+
+      <!-- Dark/Light mode -->
+      <!-- <ThemeIcon />  -->
+    </nav>
+  </div>
 </header>

@@ -1,25 +1,64 @@
 ---
-const pageTitle = "The Enjoy Inn Chinese Restaurant";
+// import markdown information;
+import info from "../js/import";
+
+const pageTitle =
+  "flex my-auto md:mx-0 items-center justify-center text-nowrap font-bold";
 ---
 
-<!-- Hero Image -->
-<div
-  id="home"
-  class="flex py-5 object-fit-cover h-100"
-  style="   background: url(../../public/images/538342.png)
-          no-repeat center center/cover;
-        height: 600px;
-      "
->
-  <div class="flex flex-col justify-center items-center w-full">
-    <h1 class="fs-5 text-center text-2xl font-bold text-black">{pageTitle}</h1>
-    <div class="mt-5">
-      <a
-        href="../menu"
-        class="bg-primary hover:bg-primary/70 text-white px-4 py-2"
+<!-- Hero -->
+<div class="overflow-hidden relative w-screen h-screen">
+  <img
+    src="/images/restaurant_table_close.jpg"
+    alt="image of dine in tables"
+    class="w-full h-full object-cover"
+  />
+
+  <!-- Dark -->
+  <div class="absolute inset-0 flex flex-col gap-15 justify-center items-center bg-black/50">
+    <!-- Centered Content -->
+    <div class="flex flex-col items-center justify-center select-none md:gap-5 gap-3 text-nowrap font-bold tracking-wide text-surface">
+      <img
+        src="/images/logo_pot_fill.svg"
+        alt="Enjoy Inn logo image"
+        class="animate-drop flex md:w-2/8 w-3/10"
+      />
+      <!-- Title -->
+      <h1
+        class:list={[
+          pageTitle,
+          "animate-fade-in md:text-7xl text-5xl font-logo",
+        ]}
       >
-        View Our Menu
-      </a>
+        {info.nameOne}
+      </h1>
+      <h2
+        class:list={[
+          pageTitle,
+          "animate-fade-in md:text-4xl text-2xl font-heading uppercase",
+        ]}
+      >
+        {info.nameTwo}
+      </h2>
     </div>
+    <!-- Menu Button -->
+    <a
+      href="/pdf/enjoy_inn_2026.pdf"
+      target="_blank"
+      class="bg-primary hover:brightness-120 transition cursor-pointer flex text-white px-3 py-2"
+    >
+      View Our Menu
+    </a>
+    <!-- Bouncing Arrow -->
+    <!-- <a
+      href="#heroMenu"
+      class="absolute flex justify-center w-full bottom-15 left-1/2 -translate-x-1/2 animate-bounce text-white"
+    >
+      <img
+        src="/images/icon_arrow_circle_down.svg"
+        alt="Scroll to next section"
+        class="h-16 w-10"
+      />
+    </a> -->
   </div>
 </div>

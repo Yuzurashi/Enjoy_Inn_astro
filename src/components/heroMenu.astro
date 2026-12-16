@@ -1,0 +1,30 @@
+---
+// import markdown information;
+import info from "../js/import";
+
+const pageTitle =
+  "flex my-auto md:mx-0 items-center justify-center text-nowrap font-bold";
+---
+
+<!-- Hero -->
+<div id="heroMenu" class="overflow-hidden relative w-screen md:h-screen h-200">
+  <img
+    src="/images/food_garlic_beef.png"
+    alt="image of food"
+    class="w-full h-full object-cover"
+  />
+
+  <!-- Dark -->
+  <div class="absolute inset-0 flex flex-col gap-15 justify-center items-center bg-black/50">
+    <!-- Centered Content -->
+    <div class="flex flex-col items-center justify-center select-none md:gap-5 gap-3 text-nowrap font-bold tracking-wide text-surface">
+      <a
+        href="/pdf/enjoy_inn_2026.pdf"
+        target="_blank"
+        class="bg-primary hover:bg-primary/70 cursor-pointer flex text-white px-3 py-2"
+      >
+        View Our Menu
+      </a>
+    </div>
+  </div>
+</div>

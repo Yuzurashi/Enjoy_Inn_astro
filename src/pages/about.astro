@@ -1,0 +1,207 @@
+---
+import BaseLayout from "../layouts/Baselayout.astro";
+
+// import markdown information;
+import info from "../js/import";
+
+const sectionContainer =
+  "flex lg:flex-row flex-col items-center lg:gap-10 gap-5 h-full";
+
+// Image
+const imageContainer = "flex flex-2 h-full";
+const sectionImage = "h-100 object-cover rounded-xl";
+
+// Info
+const sectionContent = "flex flex-3 flex-col gap-3";
+const sectionTitle =
+  "flex font-bold text-xl lg:justify-start justify-center mb-2";
+const sectionText = "flex text-lg";
+---
+
+<BaseLayout>
+  <!-- Hero1 -->
+  <div class="flex flex-col flex-3 gap-3 mask-b-from-70%">
+    <!-- Image div -->
+    <div class="overflow-hidden relative w-screen h-screen">
+      <img
+        src="/images/restaurant_tables.jpg"
+        alt=""
+        class="w-full h-full object-cover"
+      />
+      <!-- Overlay -->
+      <div class="absolute inset-0 flex flex-col gap-4 items-center justify-center bg-black/50 p-10 text-center text-surface">
+        <!-- Text position -->
+        <div class="absolute bottom-4/8 flex flex-col items-center justify-center gap-10">
+          <h1 class="font-heading flex md:text-5xl text-4xl font-semibold">
+            A Little About Us
+          </h1>
+          <h2 class="font-heading flex md:text-3xl text-2xl italic">
+            Good food, made with care, shared with our community.
+          </h2>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Info -->
+  <div class="md:p-15 mb-15">
+    <!-- Container -->
+    <div class="flex flex-col md:gap-20 gap-20 md:w-5/7 w-6/7 mx-auto">
+      <!-- Section 1 -->
+      <div class={sectionContainer}>
+        <!-- Image -->
+        <div class:list={[imageContainer, "flex-1 lg:order-1"]}>
+          <img
+            src="../../public/images/enjoy_inn_2009.png"
+            alt="image of Enjoy Inn Chinese Restaurant 2009"
+            class:list={[sectionImage, "brightness-90"]}
+          />
+        </div>
+        <!-- Text -->
+        <div class:list={[sectionContent, "lg:order-2"]}>
+          <h3 class={sectionTitle}>Our Story - How it all began</h3>
+          <p class={sectionText}>
+            For us, cooking has always been about more than just preparing food.
+            It's about sharing something we love with the people around us.
+          </p>
+          <p class={sectionText}>
+            Having proudly owned and operated our restaurant for nearly 30
+            years, we've built our business around good food, genuine
+            hospitality and the relationships we've formed with our customers
+            and local community.
+          </p>
+          <p class={sectionText}>
+            Over the years, we've remained committed to serving food that we're
+            proud of, welcoming familiar faces and meeting new ones along the
+            way. Every meal is an opportunity for us to share a little of what
+            makes our restaurant special.
+          </p>
+        </div>
+      </div>
+      <!-- Section 2 -->
+      <div class={sectionContainer}>
+        <!-- Image -->
+        <div class:list={[imageContainer, "lg:order-2"]}>
+          <img
+            src="/images/spring_rolls.png"
+            alt="image of making spring rolls"
+            class:list={[sectionImage, "brightness-90"]}
+          />
+        </div>
+        <!-- Text -->
+        <div class:list={[sectionContent, "lg:order-1"]}>
+          <h3 class={sectionTitle}>Made by Hand, Made with Care</h3>
+          <p class={sectionText}>
+            We believe good food starts with care and attention to detail.
+          </p>
+          <p class={sectionText}>
+            From our appetisers to our sauces, we take pride in preparing things
+            ourselves, by hand, and at home. Rather than relying on ready-made
+            alternatives, we put time and effort into making our food from the
+            ground up.
+          </p>
+          <p class={sectionText}>
+            Every sauce and ingredient is prepared by us, every appetiser
+            receives our attention, and every dish is made with the care we'd
+            want in a meal served to our own family.
+          </p>
+          <p class={sectionText}>
+            It's this hands-on approach that allows us to maintain the quality,
+            flavour and consistency we believe our customers deserve.
+          </p>
+        </div>
+      </div>
+      <!-- Section 3 -->
+      <div class={sectionContainer}>
+        <!-- Image -->
+        <div class:list={[imageContainer, "lg:order-1"]}>
+          <img
+            src="/images/lemon_box_1.png"
+            alt="image of donated lemons"
+            class:list={[sectionImage, "brightness-95"]}
+          />
+        </div>
+        <!-- Text -->
+        <div class:list={[sectionContent, "lg:order-2"]}>
+          <h3 class={sectionTitle}>Growing Together with Our Community</h3>
+          <p class={sectionText}>
+            A restaurant is never built on its own. Over the years, we've been
+            fortunate to receive support from the wonderful people in our local
+            community.
+          </p>
+          <p class={sectionText}>
+            We're especially grateful to the local farmers and neighbours who
+            have generously shared their fresh produce with us. Among these
+            gifts are freshly picked lemons, which we put to good use in
+            creating some of our popular sauces, including our much-loved lemon
+            sauce and sweet & sour sauce.
+          </p>
+          <p class={sectionText}>
+            It's a lovely way for our local community to become a part of the
+            food we serve every day. These small acts of generosity mean a great
+            deal to us, and we're proud to share a little of that community
+            spirit with every meal.
+          </p>
+          <p class={sectionText}>
+            We're truly thankful for everyone who has supported us along the
+            way.
+          </p>
+        </div>
+      </div>
+      <!-- Section 4 -->
+      <div class={sectionContainer}>
+        <!-- Image -->
+        <div class:list={[imageContainer, "lg:order-2"]}>
+          <img
+            src="/images/owners_1.jpg"
+            alt=""
+            class:list={[sectionImage, "brightness-95"]}
+          />
+        </div>
+        <!-- Text -->
+        <div class:list={[sectionContent, "lg:order-1"]}>
+          <h3 class={sectionTitle}>Small Team, Big Heart</h3>
+          <p class={sectionText}>
+            Behind every meal is a small team who put their time, energy and
+            care into making our restaurant what it is over the years.
+          </p>
+          <p class={sectionText}>
+            Unlike larger establishments, we're a small operation, and each
+            member plays an important role in keeping things running.
+          </p>
+          <p class={sectionText}>
+            Sometimes, unexpected circumstances such as illness, medical
+            emergencies or the need for a little rest mean we may have to close
+            at short notice. We understand that this can be inconvenient, and
+            sincerely apologise whenever it happens.
+          </p>
+          <p class={sectionText}>
+            We believe it's important to look after one anothers health, so that
+            we can continue doing what we love and welcoming you back for many
+            meals to come.
+          </p>
+          <p class={sectionText}>
+            <i class:list={["font-heading text-xl"]}>
+              Thank you for your patience, understanding and continued support
+              over the years.
+            </i>
+          </p>
+        </div>
+      </div>
+      <!-- Section Ends -->
+    </div>
+  </div>
+
+  <!-- Bottom image -->
+  <div class="relative w-full overflow-hidden mask-t-from-50%">
+    <div class="overflow-hidden relative w-full">
+      <img
+        src="/images/wall_art.png"
+        alt="image of buddah"
+        class="h-100 w-full object-cover brightness-100"
+      />
+      <!-- Dark Overlay -->
+      <div class="absolute inset-0 flex flex-col gap-4 items-center justify-center bg-black/30 text-center text-surface"></div>
+    </div>
+  </div>
+</BaseLayout>

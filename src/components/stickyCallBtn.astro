@@ -1,0 +1,30 @@
+---
+// Call Button
+const callBtn = "whitespace-nowrap cursor-pointer";
+
+// Sticky Div
+const stickyDiv =
+  "fixed bottom-0 left-0 z-50 flex w-full bg-foreground/70 backdrop-blur-md p-5 flex-row justify-around items-center md:hidden visible transition-all duration-300 ease-in-out";
+---
+
+<!-- Sticky Container -->
+<div id="mobile-sticky" class={stickyDiv}>
+  <!-- Mascot image -->
+  <div class="absolute right-3/5 flex justify-center">
+    <img
+      src="../../public/images/logo_runner.svg"
+      alt="Enjoy Inn logo image"
+      class="flex md:w-1/10 w-2/5"
+    />
+  </div>
+
+  <!-- Call btn -->
+  <div class="flex justify-center items-center">
+    <div
+      id="callButton1"
+      class="flex hover:brightness-120 cursor-pointer bg-primary text-white px-3 py-2"
+    >
+      <a class={callBtn}>Call Us Now</a>
+    </div>
+  </div>
+</div>

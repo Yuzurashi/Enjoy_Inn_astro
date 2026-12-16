@@ -1,0 +1,29 @@
+---
+// import markdown information;
+import info from "../js/import";
+
+const text = "flex";
+---
+
+<!-- Announcement -->
+<div class="flex flex-col flex-3 gap-3">
+  <!-- Image div -->
+  <div class="overflow-hidden relative w-screen md:h-200 h-screen">
+    <img
+      src="/images/buddah_announcement_crop.png"
+      alt=""
+      class="w-full h-full object-cover"
+    />
+    <div class="absolute inset-0 flex flex-col gap-4 items-center justify-center bg-black/30 p-10 text-center text-surface">
+      <!-- Text position -->
+      <p class:list={[{ text }, "font-body text-4xl mb-10"]}>
+        {info.announcementTitle}
+      </p>
+      <div class="flex flex-col items-center justify-center gap-5">
+        <p class:list={[{ text }, "font-body text-2xl"]}>{info.date}</p>
+        <p class:list={[{ text }, "font-body text-2xl"]}>{info.messageOne}</p>
+        <p class:list={[{ text }, "font-body text-2xl"]}>{info.messageTwo}</p>
+      </div>
+    </div>
+  </div>
+</div>

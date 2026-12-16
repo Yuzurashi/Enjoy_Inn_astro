@@ -1,34 +1,54 @@
 ---
+// import markdown information;
+import info from "../../src/js/import";
+
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import Sticky from "../components/stickyCallBtn.astro";
 
 import "../../tailwind/config.css";
 import "../../public/css/app.css";
-
-// const { pageTitle } = Astro.props;
-const pageTitle = "Enjoy Inn Chinese Restaurant";
 ---
 
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="Enjoy Inn Chinese Restaurant in Perth, WA. Enjoy Inn. Freshly prepared Chinese food, takeaway and handmade sauces. Best Chinese Food in Perth. Best Chinese Food. Chinese Food near me."
+    />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Original -->
+    <link rel="icon" type="image/svg+xml" href="/logo_pot_fill.svg" />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
-    <title>{pageTitle}</title>
-    <link
-      rel="icon"
-      type="image/x-icon"
-      href="../../public/images/logo_pot.svg"
-    />
+    <title>{info.pageTitle}</title>
+    <link rel="icon" type="image/svg+xml" href="/images/logo_pot_fill.svg" />
   </head>
-  <body>
+  <body class="bg-surface">
     <Header />
     <slot />
-
     <Footer />
-    <script>
-      import "../js/menu.js";
+    <Sticky />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Enjoy Inn",
+        "url": "https://yourdomain.com.au/",
+        "telephone": "(08) 9250 8618",
+        "servesCuisine": "Chinese",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Perth",
+          "addressRegion": "WA",
+          "addressCountry": "AU"
+        }
+      }
     </script>
   </body>
 </html>

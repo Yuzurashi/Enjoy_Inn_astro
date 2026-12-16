@@ -1,0 +1,93 @@
+---
+import BaseLayout from "../layouts/Baselayout.astro";
+
+// import markdown information;
+import info from "../js/import";
+
+// Heading text
+const pageHeading =
+  "font-body flex md:text-6xl text-3xl font-bold text-primary";
+
+const pageButtons =
+  "hover:text-primary hover:underline underline-offset-4 md:text-xl text-lg font-medium";
+
+const contactLinks = "cursor-pointer flex";
+const contactIcons = "size-6 mr-5 mt-1";
+---
+
+<BaseLayout>
+  <div class="flex md:p-15">
+    <!-- Container -->
+    <div class="flex lg:flex-row flex-col md:gap-5 gap-10 md:w-5/7 w-6/7 mx-auto md:pt-0 pt-10 mt-25">
+      <!-- col 1 -->
+      <div class="flex flex-col flex-3">
+        <!-- Title -->
+        <div class="flex flex-1 flex-col md:pb-10 md:gap-3 pb-5">
+          <h1 class={pageHeading}>Contact</h1>
+          <h1 class={pageHeading}>The {info.nameOne}</h1>
+          <h1 class={pageHeading}>{info.nameTwo}</h1>
+        </div>
+
+        <!-- Information -->
+        <div class="flex flex-2 flex-col justify-center md:gap-10 gap-2">
+          <!-- Call button -->
+          <div id="callButton2" class={contactLinks}>
+            <img
+              src="../../public/images/icon_phone_red.svg"
+              alt="icon of phone"
+              class:list={[contactIcons, ""]}
+            />
+            <a class={pageButtons}>{info.phone}</a>
+          </div>
+
+          <!-- Location -->
+          <div id="map2" class={contactLinks}>
+            <img
+              src="../../public/images/icon_location_red.svg"
+              alt="icon of location mark"
+              class:list={[contactIcons, ""]}
+            />
+            <p class={pageButtons}>{info.address}</p>
+          </div>
+
+          <!-- Social Media -->
+          <div class={contactLinks}>
+            <a class="flex flex-row" target="_blank" href={info.socialLink}>
+              <img
+                src="../../public/images/icon_facebook_red.svg"
+                alt="icon of facebook"
+                class:list={[contactIcons, ""]}
+              />
+              <p class={pageButtons}>{info.socialTitle}</p>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- col 2 -->
+      <!-- IMG/MAP -->
+      <div class="flex flex-2 border">
+        <iframe
+          src={info.mapiframe}
+          class="md:aspect-square aspect-square w-full"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom image -->
+  <div class="relative w-full overflow-hidden mask-t-from-50%">
+    <div class="overflow-hidden relative w-full">
+      <img
+        src="../../public/images/buddah_announcement_crop.png"
+        alt="image of buddah"
+        class="h-100 w-full object-cover brightness-100"
+      />
+      <!-- Dark Overlay -->
+      <div class="absolute inset-0 flex flex-col gap-4 items-center justify-center bg-black/30 text-center text-surface"></div>
+    </div>
+  </div>
+</BaseLayout>

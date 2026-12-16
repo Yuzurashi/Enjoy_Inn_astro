@@ -1,74 +1,61 @@
 ---
-const title = "Trading Hours";
-const hours = "4:30pm - 9:00pm";
+// import markdown information;
+import info from "../js/import";
 
 const titletxt =
   "uppercase text-lg md:text-2xl text-primary underline underline-offset-4 decoration-3 font-bold text-center";
+
 const openingtxt = "text-sm md:text-lg font-semibold";
 
-const timetxt = "text-sm md:text-lg font-semibold mr-auto";
+const timetxt = "text-sm md:text-lg font-semibold ";
 
 const subtxt = "text-xs md:text-sm font-semibold";
 ---
 
 <!-- Opening Hours -->
-<section class="flex flex-col select-none w-full bg-background p-15 justify-center items-center">
+<section class="flex flex-col font-body select-none w-full p-15 justify-center items-center">
   <!-- Box -->
   <div class="flex flex-col border-2 rounded md:p-5 py-5 gap-5">
-    <h3 class={titletxt}>{title}</h3>
+    <h3 class={titletxt}>{info.openingHoursTitle}</h3>
 
     <!-- Days Data -->
-    <div class="flex flex-col py-0 md:py-0 px-5 gap-2 w-80 md:w-100">
-      <div class="flex flex-row items-end">
+    <div class="flex flex-col py-0 md:py-0 px-5 gap-3 w-80 md:w-100">
+      <div class="flex flex-row">
         <span class={openingtxt}>Monday</span>
         <span class="dots"></span>
-        <span class={timetxt}>Closed</span>
+        <span class={timetxt}>{info.monday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Tuesday</span>
         <span class="dots"></span>
-        <span class={timetxt}>Closed</span>
+        <span class={timetxt}>{info.tuesday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Wednesday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{hours}</span>
+        <span class={timetxt}>{info.wednesday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Thursday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{hours}</span>
+        <span class={timetxt}>{info.thursday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Friday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{hours}</span>
+        <span class={timetxt}>{info.friday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Saturday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{hours}</span>
+        <span class={timetxt}>{info.saturday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Sunday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{hours}</span>
+        <span class={timetxt}>{info.sunday}</span>
       </div>
     </div>
-
-    <!-- Days Minimal -->
-    <!-- <div class="flex flex-col py-0 md:py-0 px-5 gap-2 w-80 md:w-100">
-      <div class="flex flex-row items-end">
-        <span class={openingtxt}>Mon - Tues</span>
-        <span class="dots"></span>
-        <span class={timetxt}>Closed</span>
-      </div>
-      <div class="flex flex-row">
-        <span class={openingtxt}>Wed - Sun</span>
-        <span class="dots"></span>
-        <span class={timetxt}>{hours}</span>
-      </div>
-    </div> -->
 
     <!-- Grid -->
     <!-- <div class="flex flex-row px-5 w-80 md:w-100">
@@ -82,13 +69,13 @@ const subtxt = "text-xs md:text-sm font-semibold";
         <p class={openingtxt}>Sunday</p>
       </div>
       <div class="flex flex-col flex-1 gap-2 text-end">
-        <p class={openingtxt}>Closed</p>
-        <p class={openingtxt}>Closed</p>
-        <p class={openingtxt}>{hours}</p>
-        <p class={openingtxt}>{hours}</p>
-        <p class={openingtxt}>{hours}</p>
-        <p class={openingtxt}>{hours}</p>
-        <p class={openingtxt}>{hours}</p>
+        <p class={timetxt}>{info.monday}</p>
+        <p class={timetxt}>{info.tuesday}</p>
+        <p class={timetxt}>{info.wednesday}</p>
+        <p class={timetxt}>{info.thursday}</p>
+        <p class={timetxt}>{info.friday}</p>
+        <p class={timetxt}>{info.saturday}</p>
+        <p class={timetxt}>{info.sunday}</p>
       </div>
     </div> -->
 

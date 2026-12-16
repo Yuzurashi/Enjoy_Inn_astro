@@ -1,15 +1,88 @@
 @import "tailwindcss";
 
 @theme {
+  /* Colour */
   --color-primary: #9f0713; /* Red */
-  --color-secondary: #ad313a;
-  --color-tertiary: #66bb6a;
-  --color-quaternary: #1b5e20;
+  --color-secondary: #ad313a; /*  */
+  --color-tertiary: #66bb6a; /*  */
+  --color-quaternary: #1b5e20; /*  */
 
-  --color-foreground: #404040; /* Dark Grey*/
-  --color-background: #f8f8f8; /* Light Grey*/
+  --color-foreground: #333333; /* Dark Grey*/
+  --color-background: #e0e0e0; /* Light Grey*/
   --color-surface: #e0e0e0; /* Light Grey */
   --color-surface-light: #edebeb; /* Lighter Grey */
+
+  /* Font themes */
+  --font-logo: "GreatVibes", cursive;
+  --font-heading: "Cormorant", serif;
+  --font-chinese: "MaShanZheng", serif;
+  --font-body: "Open Sans", sans-serif;
+
+  /* Animation Bounce */
+  --animate-drop: drop 1500ms ease-in 1;
+  @keyframes drop {
+    0% {
+      transform: translateY(-100px);
+      opacity: 0;
+    }
+    50% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(0);
+    }
+  }
+
+  /* Animation Fade-in */
+  --animate-fade-in: fade-in 1500ms ease-out;
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    50% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+}
+
+/* Fonts */
+@font-face {
+  /* Cursive */
+  font-family: "GreatVibes";
+  src: url("/public/fonts/GreatVibes-Regular.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  /* Block */
+  font-family: "Cormorant";
+  src: url("/public/fonts/CormorantGaramond-Medium.ttf") format("truetype");
+  font-weight: 200;
+  font-display: swap;
+}
+@font-face {
+  /* Characters */
+  font-family: "MaShanZheng";
+  src: url("/public/fonts/MaShanZheng-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  /* Body txt */
+  font-family: "Open Sans";
+  src: url("/public/fonts/OpenSans-VariableFont_wdth,wght.ttf")
+    format("truetype");
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "Open Sans";
 }
 
 html.dark {
@@ -35,10 +108,7 @@ html.dark {
   color: #ff9776;
 }
 
-:has(.menu[aria-expanded="true"]) .nav-links {
-  display: unset;
-}
-
+/* Trading Hours */
 .dots {
   content: "";
   flex: 1; /* takes up all remaining space */
