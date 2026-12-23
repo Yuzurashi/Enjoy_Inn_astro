@@ -57,36 +57,39 @@ const questionBtn = document.getElementById("questionBtn");
 const questionList = document.getElementById("questionList");
 const questionArrow = document.getElementById("questionArrow");
 
-questionBtn.addEventListener("click", function () {
-  if (questionList.classList.contains("hidden")) {
-    questionList.classList.add("flex");
-    questionList.classList.remove("hidden");
-    questionArrow.classList.add("rotate-180");
-  } else {
-    questionList.classList.add("hidden");
-    questionList.classList.remove("flex");
-    questionArrow.classList.remove("rotate-180");
-  }
-});
+if (questionBtn && questionList && questionArrow) {
+  questionBtn.addEventListener("click", function () {
+    if (questionList.classList.contains("hidden")) {
+      questionList.classList.add("flex");
+      questionList.classList.remove("hidden");
+      questionArrow.classList.add("rotate-180");
+    } else {
+      questionList.classList.add("hidden");
+      questionList.classList.remove("flex");
+      questionArrow.classList.remove("rotate-180");
+    }
+  });
+}
 
 // Sticky call button
 const sticky = document.getElementById("mobile-sticky");
 const footer = document.getElementById("footer");
 
-const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        sticky.classList.remove("opacity-100", "visible");
-        sticky.classList.add("opacity-0", "invisible");
-      } else {
-        sticky.classList.remove("opacity-0", "invisible");
-        sticky.classList.add("opacity-100", "visible");
-      }
-    });
-  },
-  {
-    threshold: 0,
-  },
-);
-observer.observe(footer);
+if (sticky && footer) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          sticky.classList.remove("opacity-100", "visible");
+          sticky.classList.add("opacity-0", "invisible");
+        } else {
+          sticky.classList.remove("opacity-0", "invisible");
+          sticky.classList.add("opacity-100", "visible");
+        }
+      });
+    },
+    { threshold: 0 },
+  );
+
+  observer.observe(footer);
+}
