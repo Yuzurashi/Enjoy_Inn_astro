@@ -8,21 +8,39 @@ const text = "flex";
 <!-- Announcement -->
 <div class="flex flex-col flex-3 gap-3">
   <!-- Image div -->
-  <div class="relative w-screen md:h-200 h-screen">
+  <div class="relative w-screen md:h-200 h-150">
     <img
-      src="/images/buddah_announcement_crop.png"
-      alt=""
+      src="/images/pot_1.jpg"
+      alt="image of pot"
       class="w-full h-full object-cover"
     />
-    <div class="absolute inset-0 flex flex-col gap-4 items-center justify-center bg-black/30 p-10 text-center text-surface">
-      <!-- Text position -->
-      <p class:list={[{ text }, "font-body text-4xl mb-10"]}>
-        {info.announcementTitle}
-      </p>
-      <div class="flex flex-col items-center justify-center gap-5">
-        <p class:list={[{ text }, "font-body text-2xl"]}>{info.date}</p>
-        <p class:list={[{ text }, "font-body text-2xl"]}>{info.messageOne}</p>
-        <p class:list={[{ text }, "font-body text-2xl"]}>{info.messageTwo}</p>
+    <!-- Dark Overlay -->
+    <div class="absolute inset-0 flex bg-black/50">
+      <!-- Info Div -->
+      <div class="flex flex-col md:w-2/3 w-full justify-center mx-auto gap-5 p-10 text-center text-surface">
+        <!-- Text position -->
+        <p
+          class:list={[
+            { text },
+            "font-body md:text-4xl text-2xl md:mb-10 mb-5",
+          ]}
+        >
+          {info.announcementTitle}
+        </p>
+        <div class="flex flex-col items-center justify-center md:gap-10 gap-8">
+          <p class:list={[{ text }, "font-body md:text-lg text-base"]}>
+            {info.date}
+          </p>
+          <p class:list={[{ text }, "font-body md:text-2xl text-xl"]}>
+            {info.messageOne}
+          </p>
+          <p class:list={[{ text }, "font-body md:text-2xl text-xl"]}>
+            {info.messageTwo}
+          </p>
+          <p class:list={[{ text }, "font-heading italic md:text-xl text-lg"]}>
+            {info.messageThree}
+          </p>
+        </div>
       </div>
     </div>
   </div>

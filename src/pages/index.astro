@@ -4,7 +4,6 @@ import info from "../js/import";
 
 import BaseLayout from "../layouts/Baselayout.astro";
 import HeroImage from "../components/hero.astro";
-import HeroMenu from "../components/heroMenu.astro";
 import OpeningHours from "../components/OpeningHours.astro";
 import Questions from "../components/Questions.astro";
 import Announcement from "../components/announcement.astro";
@@ -15,10 +14,9 @@ import Greeting from "../components/Greeting";
 
 <BaseLayout>
   <HeroImage />
-  <!-- <HeroMenu /> -->
   <Announcement />
   <OpeningHours />
-  <!-- <Questions /> -->
+  <Questions />
   <!-- <Tester /> -->
   <!-- <Greeting client:load messages={["歡迎", "你好", "欢迎", "Hello"]} /> -->
 </BaseLayout>

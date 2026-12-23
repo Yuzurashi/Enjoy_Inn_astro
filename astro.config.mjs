@@ -5,6 +5,6 @@ import preact from "@astrojs/preact";
 import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
-  site: "https://yourdomain.com.au",
+  site: "https://enjoy-inn-astro.vercel.app//",
   integrations: [preact(), sitemap()],
 });

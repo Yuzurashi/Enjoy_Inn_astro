@@ -30,32 +30,44 @@ map.forEach((id) => {
 });
 
 // Menu navigation
-function navigationResponsive() {
-  const navigation = document.getElementById("navigation");
-  const menu = document.getElementById("menu");
+const navigation = document.getElementById("navigation");
+const menu = document.getElementById("menu");
 
-  menu.addEventListener("click", function (event) {
-    event.stopPropagation();
+menu.addEventListener("click", function (event) {
+  event.stopPropagation();
 
-    if (navigation.classList.contains("hidden")) {
-      navigation.classList.add("flex", "flex-col");
-      navigation.classList.remove("hidden");
-    } else {
-      navigation.classList.add("hidden");
-      navigation.classList.remove("flex", "flex-col");
-    }
-  });
+  if (navigation.classList.contains("hidden")) {
+    navigation.classList.add("flex", "flex-col");
+    navigation.classList.remove("hidden");
+  } else {
+    navigation.classList.add("hidden");
+    navigation.classList.remove("flex", "flex-col");
+  }
+});
+// If CLICK is outside both navigation and hamburger icon
+document.addEventListener("click", function (event) {
+  if (!navigation.contains(event.target) && !menu.contains(event.target)) {
+    navigation.classList.add("hidden");
+    navigation.classList.remove("flex", "flex-col");
+  }
+});
 
-  document.addEventListener("click", function (event) {
-    // If click is outside both navigation and hamburger icon
-    if (!navigation.contains(event.target) && !menu.contains(event.target)) {
-      navigation.classList.add("hidden");
-      navigation.classList.remove("flex", "flex-col");
-    }
-  });
-}
+// Question dropdown
+const questionBtn = document.getElementById("questionBtn");
+const questionList = document.getElementById("questionList");
+const questionArrow = document.getElementById("questionArrow");
 
-navigationResponsive();
+questionBtn.addEventListener("click", function () {
+  if (questionList.classList.contains("hidden")) {
+    questionList.classList.add("flex");
+    questionList.classList.remove("hidden");
+    questionArrow.classList.add("rotate-180");
+  } else {
+    questionList.classList.add("hidden");
+    questionList.classList.remove("flex");
+    questionArrow.classList.remove("rotate-180");
+  }
+});
 
 // Sticky call button
 const sticky = document.getElementById("mobile-sticky");
