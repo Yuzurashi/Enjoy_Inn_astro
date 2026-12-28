@@ -92,6 +92,10 @@ The generated website will be available in the `dist/` directory.
 - Test changes before publishing them.
 - Keep the GitHub repository and CMS connection accessible to the people responsible for maintaining the website.
 
+## 🥳 Website Domain
+
+www.enjoy-inn.com.au
+
 ---
 
 **Developed for Enjoy Inn Chinese Restaurant.**
