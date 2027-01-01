@@ -1,6 +1,11 @@
 ---
 // import markdown information;
-import info from "../js/import";
+import info, {
+  announcement,
+  openingHour,
+  contact,
+  socialMedia,
+} from "../js/import.js";
 
 // Columns
 const columns = "flex flex-col flex-1 gap-2";
@@ -106,7 +111,7 @@ const callBtn = "whitespace-nowrap cursor-pointer bg-primary";
               alt="icon of phone"
               class={footerIcon}
             />
-            <a class={pageButtons}>{info.phone}</a>
+            <a class={pageButtons}>{contact.phone}</a>
           </div>
 
           <!-- Location -->
@@ -117,7 +122,7 @@ const callBtn = "whitespace-nowrap cursor-pointer bg-primary";
               class={footerIcon}
             />
             <!-- <p class={pageButtons}>{location}</p> -->
-            <p class={pageButtons}>{info.address}</p>
+            <p class={pageButtons}>{contact.address}</p>
           </div>
         </div>
 
@@ -127,7 +132,7 @@ const callBtn = "whitespace-nowrap cursor-pointer bg-primary";
           <div class="flex flex-row">
             <a
               class:list={[contactContainer, ""]}
-              href={info.socialLink}
+              href={socialMedia.socialLink}
               target="_blank"
             >
               <img
@@ -135,7 +140,7 @@ const callBtn = "whitespace-nowrap cursor-pointer bg-primary";
                 alt="icon of facebook"
                 class={footerIcon}
               />
-              <p class:list={[pageButtons, ""]}>{info.socialTitle}</p>
+              <p class:list={[pageButtons, ""]}>{socialMedia.socialTitle}</p>
             </a>
           </div>
         </div>

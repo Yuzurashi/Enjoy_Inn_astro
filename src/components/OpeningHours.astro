@@ -1,6 +1,11 @@
 ---
 // import markdown information;
-import info from "../js/import";
+import info, {
+  announcement,
+  openingHour,
+  contact,
+  socialMedia,
+} from "../js/import.js";
 
 const titletxt =
   "uppercase text-lg md:text-2xl text-primary underline underline-offset-4 decoration-3 font-bold text-center";
@@ -16,44 +21,44 @@ const subtxt = "text-xs md:text-sm font-semibold";
 <section class="flex flex-col font-body select-none w-full p-15 justify-center items-center">
   <!-- Box -->
   <div class="flex flex-col border-2 rounded md:p-5 py-5 gap-5">
-    <h3 class={titletxt}>{info.openingHoursTitle}</h3>
+    <h3 class={titletxt}>{openingHour.openingHoursTitle}</h3>
 
     <!-- Days Data -->
     <div class="flex flex-col py-0 md:py-0 px-5 gap-3 w-80 md:w-100">
       <div class="flex flex-row">
         <span class={openingtxt}>Monday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{info.monday}</span>
+        <span class={timetxt}>{openingHour.monday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Tuesday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{info.tuesday}</span>
+        <span class={timetxt}>{openingHour.tuesday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Wednesday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{info.wednesday}</span>
+        <span class={timetxt}>{openingHour.wednesday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Thursday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{info.thursday}</span>
+        <span class={timetxt}>{openingHour.thursday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Friday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{info.friday}</span>
+        <span class={timetxt}>{openingHour.friday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Saturday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{info.saturday}</span>
+        <span class={timetxt}>{openingHour.saturday}</span>
       </div>
       <div class="flex flex-row">
         <span class={openingtxt}>Sunday</span>
         <span class="dots"></span>
-        <span class={timetxt}>{info.sunday}</span>
+        <span class={timetxt}>{openingHour.sunday}</span>
       </div>
     </div>
 

@@ -2,7 +2,12 @@
 import BaseLayout from "../layouts/Baselayout.astro";
 
 // import markdown information;
-import info from "../js/import";
+import info, {
+  announcement,
+  openingHour,
+  contact,
+  socialMedia,
+} from "../js/import.js";
 
 // Heading text
 const pageHeading =
@@ -37,7 +42,7 @@ const contactIcons = "size-6 mr-5 mt-1";
               alt="icon of phone"
               class:list={[contactIcons, ""]}
             />
-            <a class={pageButtons}>{info.phone}</a>
+            <a class={pageButtons}>{contact.phone}</a>
           </div>
 
           <!-- Location -->
@@ -47,18 +52,22 @@ const contactIcons = "size-6 mr-5 mt-1";
               alt="icon of location mark"
               class:list={[contactIcons, ""]}
             />
-            <p class={pageButtons}>{info.address}</p>
+            <p class={pageButtons}>{contact.address}</p>
           </div>
 
           <!-- Social Media -->
           <div class={contactLinks}>
-            <a class="flex flex-row" target="_blank" href={info.socialLink}>
+            <a
+              class="flex flex-row"
+              target="_blank"
+              href={socialMedia.socialLink}
+            >
               <img
                 src="/images/icon_facebook_red.svg"
                 alt="icon of facebook"
                 class:list={[contactIcons, ""]}
               />
-              <p class={pageButtons}>{info.socialTitle}</p>
+              <p class={pageButtons}>{socialMedia.socialTitle}</p>
             </a>
           </div>
         </div>
@@ -68,7 +77,7 @@ const contactIcons = "size-6 mr-5 mt-1";
       <!-- IMG/MAP -->
       <div class="flex flex-2 border">
         <iframe
-          src={info.mapiframe}
+          src={contact.mapiframe}
           class="md:aspect-square aspect-square w-full"
           allowfullscreen=""
           loading="lazy"

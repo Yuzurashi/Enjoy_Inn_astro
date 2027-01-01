@@ -29,85 +29,112 @@ content:
             type: string
             label: Page Title
 
-          # Announcements
+      # Announcement
+      - name: announcements
+        label: Announcements
+        type: file
+        path: src/pages/posts/announcements.md
+        fields:
           - name: announcementTitle
             type: string
             label: Announcement Heading
-
           - name: date
             type: string
-            label: Announcement Date
-
+            label: Date
           - name: messageOne
             type: text
-            label: Announcement Message 1
-
+            label: Message 1
           - name: messageTwo
             type: text
-            label: Announcement Message 2
-
+            label: Message 2
           - name: messageThree
             type: text
-            label: Announcement Message 3
+            label: Message 3
 
-          # Contact Information
+      # Opening Hours
+      - name: opening_hours
+        label: Opening Hours
+        type: file
+        path: src/pages/posts/opening-hours.md
+        fields:
+          - name: openingHoursTitle
+            type: string
+            label: Heading
+          - name: monday
+            type: string
+            label: Monday
+          - name: tuesday
+            type: string
+            label: Tuesday
+          - name: wednesday
+            type: string
+            label: Wednesday
+          - name: thursday
+            type: string
+            label: Thursday
+          - name: friday
+            type: string
+            label: Friday
+          - name: saturday
+            type: string
+            label: Saturday
+          - name: sunday
+            type: string
+            label: Sunday
+
+      # Contact
+      - name: contact
+        label: Contact Information
+        type: file
+        path: src/pages/posts/contact.md
+        fields:
           - name: phone
             type: string
             label: Phone Number
-
           - name: address
             type: string
-            label: Restaurant Address
-
+            label: Address
           - name: map
             type: string
             label: Google Maps Link
-
           - name: mapiframe
             type: string
-            label: Google Maps Embed URL
+            label: Google Maps Embed
 
-          # Social Media
+      # Social Media
+      - name: social_media
+        label: Social Media
+        type: file
+        path: src/pages/posts/social-media.md
+        fields:
           - name: socialTitle
             type: string
             label: Social Media Title
-
           - name: socialLink
             type: string
             label: Social Media Link
 
-          # Opening Hours
-          - name: openingHoursTitle
-            type: string
-            label: Opening Hours Heading
+  # Questions / FAQ
+  - name: questions
+    label: Questions
+    type: collection
+    path: src/pages/questions
+    fields:
+      - name: question
+        type: string
+        label: Question
 
-          - name: monday
-            type: string
-            label: Monday
+      - name: answer
+        type: text
+        label: Short Answer
 
-          - name: tuesday
-            type: string
-            label: Tuesday
+      - name: description
+        type: string
+        label: Description
 
-          - name: wednesday
-            type: string
-            label: Wednesday
-
-          - name: thursday
-            type: string
-            label: Thursday
-
-          - name: friday
-            type: string
-            label: Friday
-
-          - name: saturday
-            type: string
-            label: Saturday
-
-          - name: sunday
-            type: string
-            label: Sunday
+      - name: body
+        type: rich-text
+        label: Full Answer
 
 settings:
   content:

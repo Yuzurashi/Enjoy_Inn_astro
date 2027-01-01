@@ -1,6 +1,11 @@
 ---
 // import markdown information;
-import info from "../js/import";
+import info, {
+  announcement,
+  openingHour,
+  contact,
+  socialMedia,
+} from "../js/import.js";
 
 const text = "flex";
 ---
@@ -25,20 +30,20 @@ const text = "flex";
             "font-body md:text-4xl text-2xl md:mb-10 mb-5",
           ]}
         >
-          {info.announcementTitle}
+          {announcement.announcementTitle}
         </p>
         <div class="flex flex-col items-center justify-center md:gap-10 gap-8">
           <p class:list={[{ text }, "font-body md:text-lg text-base"]}>
-            {info.date}
+            {announcement.date}
           </p>
           <p class:list={[{ text }, "font-body md:text-2xl text-xl"]}>
-            {info.messageOne}
+            {announcement.messageOne}
           </p>
           <p class:list={[{ text }, "font-body md:text-2xl text-xl"]}>
-            {info.messageTwo}
+            {announcement.messageTwo}
           </p>
           <p class:list={[{ text }, "font-heading italic md:text-xl text-lg"]}>
-            {info.messageThree}
+            {announcement.messageThree}
           </p>
         </div>
       </div>
