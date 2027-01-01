@@ -116,8 +116,8 @@ content:
             label: Page Title
 
       # Social Media
-      - name: general
-        label: General
+      - name: social_media
+        label: Social Media
         type: file
         path: src/pages/posts/details.md
         fields:
