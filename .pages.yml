@@ -1,0 +1,30 @@
+content:
+  - name: restaurant_details
+    label: Restaurant Announcement Information
+    type: file
+    path: src/pages/posts/details.md
+    fields:
+      # Announcements
+      - name: announcementTitle
+        type: string
+        label: Announcement Heading
+
+      - name: date
+        type: string
+        label: Announcement Date
+
+      - name: messageOne
+        type: text
+        label: Announcement Message 1
+
+      - name: messageTwo
+        type: text
+        label: Announcement Message 2
+
+      - name: messageThree
+        type: text
+        label: Announcement Message 3
+
+settings:
+  content:
+    merge: true
