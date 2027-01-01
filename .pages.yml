@@ -8,107 +8,93 @@ content:
         type: file
         path: src/pages/posts/details.md
         fields:
-          # General Information
           - name: title
             type: string
             label: Website Title
-
           - name: description
             type: text
             label: Website Description
-
           - name: nameOne
             type: string
             label: Restaurant Name (First)
-
           - name: nameTwo
             type: string
             label: Restaurant Name (Second)
-
           - name: pageTitle
             type: string
             label: Page Title
-
-          # Announcements
           - name: announcementTitle
             type: string
             label: Announcement Heading
-
           - name: date
             type: string
             label: Announcement Date
-
           - name: messageOne
             type: text
             label: Announcement Message 1
-
           - name: messageTwo
             type: text
             label: Announcement Message 2
-
           - name: messageThree
             type: text
             label: Announcement Message 3
-
-          # Contact Information
           - name: phone
             type: string
             label: Phone Number
-
           - name: address
             type: string
             label: Restaurant Address
-
           - name: map
             type: string
             label: Google Maps Link
-
           - name: mapiframe
             type: string
             label: Google Maps Embed URL
-
-          # Social Media
           - name: socialTitle
             type: string
             label: Social Media Title
-
           - name: socialLink
             type: string
             label: Social Media Link
-
-          # Opening Hours
           - name: openingHoursTitle
             type: string
             label: Opening Hours Heading
-
           - name: monday
             type: string
             label: Monday
-
           - name: tuesday
             type: string
             label: Tuesday
-
           - name: wednesday
             type: string
             label: Wednesday
-
           - name: thursday
             type: string
             label: Thursday
-
           - name: friday
             type: string
             label: Friday
-
           - name: saturday
             type: string
             label: Saturday
-
           - name: sunday
             type: string
             label: Sunday
-
+          - name: body
+            type: rich-text
+  - name: questions
+    label: Questions
+    type: collection
+    path: src/pages/questions
+    fields:
+      - name: question
+        type: string
+      - name: answer
+        type: text
+      - name: description
+        type: string
+      - name: body
+        type: rich-text
 settings:
   content:
     merge: true
