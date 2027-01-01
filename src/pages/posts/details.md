@@ -9,9 +9,9 @@ pageTitle: "Enjoy Inn Chinese Restaurant"
 
 # Announcements
 announcementTitle: "Announcement"
-date: "23rd December 2026"
-messageOne: "We have returned from our break and ready to cook."
-messageTwo: "We will be closed on Christmas Day."
+date: "Date"
+messageOne: "Message One"
+messageTwo: "Message Two"
 messageThree: "Thank you for your continued support."
 
 # Contact

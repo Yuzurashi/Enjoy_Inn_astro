@@ -3,33 +3,12 @@ content:
     label: Website Information
     type: group
     items:
-      - name: restaurant_details
-        label: Restaurant Details
+      # Announcements
+      - name: announcement
+        label: Announcement
         type: file
         path: src/pages/posts/details.md
         fields:
-          # General Information
-          - name: title
-            type: string
-            label: Website Title
-
-          - name: description
-            type: text
-            label: Website Description
-
-          - name: nameOne
-            type: string
-            label: Restaurant Name (First)
-
-          - name: nameTwo
-            type: string
-            label: Restaurant Name (Second)
-
-          - name: pageTitle
-            type: string
-            label: Page Title
-
-          # Announcements
           - name: announcementTitle
             type: string
             label: Announcement Heading
@@ -50,33 +29,12 @@ content:
             type: text
             label: Announcement Message 3
 
-          # Contact Information
-          - name: phone
-            type: string
-            label: Phone Number
-
-          - name: address
-            type: string
-            label: Restaurant Address
-
-          - name: map
-            type: string
-            label: Google Maps Link
-
-          - name: mapiframe
-            type: string
-            label: Google Maps Embed URL
-
-          # Social Media
-          - name: socialTitle
-            type: string
-            label: Social Media Title
-
-          - name: socialLink
-            type: string
-            label: Social Media Link
-
-          # Opening Hours
+      # Opening Hours
+      - name: opening_hours
+        label: Opening Hours
+        type: file
+        path: src/pages/posts/details.md
+        fields:
           - name: openingHoursTitle
             type: string
             label: Opening Hours Heading
@@ -108,6 +66,68 @@ content:
           - name: sunday
             type: string
             label: Sunday
+
+      # Contact Information
+      - name: contact_information
+        label: Contact Information
+        type: file
+        path: src/pages/posts/details.md
+        fields:
+          - name: phone
+            type: string
+            label: Phone Number
+
+          - name: address
+            type: string
+            label: Restaurant Address
+
+          - name: map
+            type: string
+            label: Google Maps Link
+
+          - name: mapiframe
+            type: string
+            label: Google Maps Embed URL
+
+      # General Information
+      - name: general
+        label: General
+        type: file
+        path: src/pages/posts/details.md
+        fields:
+          - name: title
+            type: string
+            label: Website Title
+
+          - name: description
+            type: text
+            label: Website Description
+
+          - name: nameOne
+            type: string
+            label: Restaurant Name (First)
+
+          - name: nameTwo
+            type: string
+            label: Restaurant Name (Second)
+
+          - name: pageTitle
+            type: string
+            label: Page Title
+
+      # Social Media
+      - name: general
+        label: General
+        type: file
+        path: src/pages/posts/details.md
+        fields:
+          - name: socialTitle
+            type: string
+            label: Social Media Title
+
+          - name: socialLink
+            type: string
+            label: Social Media Link
 
 settings:
   content:
