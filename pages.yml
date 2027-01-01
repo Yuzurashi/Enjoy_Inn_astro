@@ -6,7 +6,7 @@ content:
       - name: restaurant_details
         label: Restaurant Details
         type: file
-        path: src/pages/posts/details.md
+        path: src/pages/posts/info.md
         fields:
           # General Information
           - name: title
@@ -33,7 +33,7 @@ content:
       - name: announcements
         label: Announcements
         type: file
-        path: src/pages/posts/announcements.md
+        path: src/pages/posts/announcement.md
         fields:
           - name: announcementTitle
             type: string
@@ -55,7 +55,7 @@ content:
       - name: opening_hours
         label: Opening Hours
         type: file
-        path: src/pages/posts/opening-hours.md
+        path: src/pages/posts/openingHours.md
         fields:
           - name: openingHoursTitle
             type: string
@@ -105,7 +105,7 @@ content:
       - name: social_media
         label: Social Media
         type: file
-        path: src/pages/posts/social-media.md
+        path: src/pages/posts/socialMedia.md
         fields:
           - name: socialTitle
             type: string
