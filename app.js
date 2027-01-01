@@ -1,5 +1,11 @@
 // Import Data
-import info from "./src/js/import";
+
+import info, {
+  announcement,
+  openingHour,
+  contact,
+  socialMedia,
+} from "./src/js/import";
 
 // Phone Call
 const callButtons = [
@@ -9,7 +15,7 @@ const callButtons = [
   "callButton4",
 ];
 function callNumber() {
-  window.location.href = `tel:${info.phone}`;
+  window.location.href = `tel:${contact.phone}`;
 }
 callButtons.forEach((id) => {
   document.getElementById(id)?.addEventListener("click", function () {
@@ -21,7 +27,7 @@ callButtons.forEach((id) => {
 const map = ["map1", "map2"];
 
 function openMap() {
-  window.open(info.map, "_blank");
+  window.open(contact.map, "_blank");
 }
 map.forEach((id) => {
   document.getElementById(id)?.addEventListener("click", function () {
@@ -44,7 +50,7 @@ menu.addEventListener("click", function (event) {
     navigation.classList.remove("flex", "flex-col");
   }
 });
-// If CLICK is outside both navigation and hamburger icon
+// If CliCK is outside both navigation and hamburger icon
 document.addEventListener("click", function (event) {
   if (!navigation.contains(event.target) && !menu.contains(event.target)) {
     navigation.classList.add("hidden");
@@ -71,7 +77,7 @@ if (questionBtn && questionList && questionArrow) {
   });
 }
 
-// Sticky call button
+// Sticky call banner
 const sticky = document.getElementById("mobile-sticky");
 const footer = document.getElementById("footer");
 
