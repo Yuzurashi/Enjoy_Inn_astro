@@ -1,6 +1,6 @@
 content:
   - name: restaurant_details
-    label: Restaurant Information
+    label: Restaurant Announcement Information
     type: file
     path: src/pages/posts/details.md
     fields:
